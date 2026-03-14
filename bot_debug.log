@@ -1,0 +1,118 @@
+2026-03-10 19:39:25,788 - __main__ - INFO - ���� ������ ����������������
+2026-03-10 19:39:26,542 - aiogram.dispatcher - INFO - Start polling
+2026-03-10 19:39:26,620 - aiogram.dispatcher - INFO - Run polling for bot @haslerrassilka_mybot id=8642131121 - '������'
+2026-03-10 19:40:05,292 - aiogram.event - INFO - Update id=194206247 is handled. Duration 1484 ms by bot id=8642131121
+2026-03-10 19:40:08,412 - aiogram.event - INFO - Update id=194206248 is handled. Duration 576 ms by bot id=8642131121
+2026-03-10 19:40:11,090 - aiogram.event - INFO - Update id=194206249 is handled. Duration 925 ms by bot id=8642131121
+2026-03-10 19:40:15,786 - aiogram.event - INFO - Update id=194206250 is handled. Duration 0 ms by bot id=8642131121
+2026-03-10 19:40:37,046 - aiogram.event - INFO - Update id=194206251 is handled. Duration 108 ms by bot id=8642131121
+2026-03-10 19:42:10,530 - aiogram.event - INFO - Update id=194206252 is handled. Duration 323 ms by bot id=8642131121
+2026-03-10 19:42:19,074 - aiogram.event - INFO - Update id=194206253 is handled. Duration 0 ms by bot id=8642131121
+2026-03-10 19:45:20,075 - __main__ - INFO - Database initialized
+2026-03-10 19:45:20,754 - __main__ - INFO - Bot @haslerrassilka_mybot started successfully!
+2026-03-10 19:45:20,754 - __main__ - INFO - API_ID: 32347926
+2026-03-10 19:45:20,754 - __main__ - INFO - ADMIN_IDS: [1366437406]
+2026-03-10 19:45:20,754 - __main__ - ERROR - Critical error: 'Database' object has no attribute 'get_accounts'
+2026-03-10 19:45:20,755 - __main__ - ERROR - Traceback (most recent call last):
+  File "C:\Users\Вячеслав\Desktop\Новая папка (9)\main.py", line 840, in main
+    accounts = db.get_accounts()
+               ^^^^^^^^^^^^^^^
+AttributeError: 'Database' object has no attribute 'get_accounts'
+
+2026-03-10 19:45:20,755 - __main__ - ERROR - Error checking scheduled mailings: 'Database' object has no attribute 'get_pending_mailings'
+2026-03-10 19:45:20,839 - asyncio - ERROR - Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x00000238B799F380>
+2026-03-10 19:45:20,839 - asyncio - ERROR - Unclosed connector
+connections: ['deque([(<aiohttp.client_proto.ResponseHandler object at 0x00000238B78D8DD0>, 4901.6337874)])']
+connector: <aiohttp.connector.TCPConnector object at 0x00000238B799EF90>
+2026-03-10 19:51:07,648 - __main__ - INFO - Database initialized
+2026-03-10 19:51:08,370 - __main__ - INFO - Bot @haslerrassilka_mybot started successfully!
+2026-03-10 19:51:08,370 - __main__ - INFO - API_ID: 32347926
+2026-03-10 19:51:08,370 - __main__ - INFO - ADMIN_IDS: [1366437406]
+2026-03-10 19:51:08,370 - __main__ - INFO - Found 0 accounts in database
+2026-03-10 19:51:08,371 - __main__ - INFO - Bot is ready!
+2026-03-10 19:51:08,371 - aiogram.dispatcher - INFO - Start polling
+2026-03-10 19:51:08,454 - aiogram.dispatcher - INFO - Run polling for bot @haslerrassilka_mybot id=8642131121 - 'хаслер'
+2026-03-10 19:51:15,246 - aiogram.event - INFO - Update id=194206254 is handled. Duration 696 ms by bot id=8642131121
+2026-03-10 19:51:18,753 - aiogram.event - INFO - Update id=194206255 is handled. Duration 104 ms by bot id=8642131121
+2026-03-10 19:51:21,067 - aiogram.event - INFO - Update id=194206256 is handled. Duration 536 ms by bot id=8642131121
+2026-03-10 19:51:28,432 - aiogram.event - INFO - Update id=194206257 is handled. Duration 0 ms by bot id=8642131121
+2026-03-10 19:56:29,963 - __main__ - INFO - База данных инициализирована
+2026-03-10 19:56:30,298 - __main__ - INFO - ✅ Бот @haslerrassilka_mybot успешно запущен!
+2026-03-10 19:56:30,298 - __main__ - INFO - ✅ API_ID: 32347926
+2026-03-10 19:56:30,298 - __main__ - INFO - ✅ ADMIN_IDS: [1366437406]
+2026-03-10 19:56:30,299 - __main__ - INFO - Найдено 0 аккаунтов в базе данных
+2026-03-10 19:56:30,299 - __main__ - INFO - 🚀 Бот готов к работе!
+2026-03-10 19:56:30,299 - aiogram.dispatcher - INFO - Start polling
+2026-03-10 19:56:30,378 - aiogram.dispatcher - INFO - Run polling for bot @haslerrassilka_mybot id=8642131121 - 'хаслер'
+2026-03-10 19:56:34,428 - aiogram.event - INFO - Update id=194206258 is handled. Duration 1332 ms by bot id=8642131121
+2026-03-10 19:56:37,411 - aiogram.event - INFO - Update id=194206259 is handled. Duration 717 ms by bot id=8642131121
+2026-03-10 19:56:39,612 - aiogram.event - INFO - Update id=194206260 is handled. Duration 802 ms by bot id=8642131121
+2026-03-10 19:56:44,387 - aiogram.event - INFO - Update id=194206261 is handled. Duration 0 ms by bot id=8642131121
+2026-03-10 19:56:56,635 - aiogram.event - INFO - Update id=194206262 is handled. Duration 0 ms by bot id=8642131121
+2026-03-10 20:03:56,118 - __main__ - INFO - База данных инициализирована
+2026-03-10 20:03:56,119 - asyncio - DEBUG - Using proactor: IocpProactor
+2026-03-10 20:03:56,816 - __main__ - INFO - ✅ Бот @haslerrassilka_mybot успешно запущен!
+2026-03-10 20:03:56,817 - __main__ - INFO - ✅ API_ID: 32347926
+2026-03-10 20:03:56,817 - __main__ - INFO - ✅ ADMIN_IDS: [1366437406]
+2026-03-10 20:03:56,817 - __main__ - INFO - Найдено 0 аккаунтов в базе данных
+2026-03-10 20:03:56,817 - __main__ - INFO - 🚀 Бот готов к работе!
+2026-03-10 20:03:56,818 - aiogram.dispatcher - INFO - Start polling
+2026-03-10 20:03:56,893 - aiogram.dispatcher - INFO - Run polling for bot @haslerrassilka_mybot id=8642131121 - 'хаслер'
+2026-03-10 20:04:02,482 - __main__ - INFO - Пользователь 1366437406 запустил бота
+2026-03-10 20:04:04,039 - aiogram.event - INFO - Update id=194206263 is handled. Duration 1556 ms by bot id=8642131121
+2026-03-10 20:04:05,856 - __main__ - INFO - Нажата кнопка: 📱 Управление аккаунтами
+2026-03-10 20:04:05,856 - __main__ - INFO - Показываем меню управления аккаунтами
+2026-03-10 20:04:05,967 - aiogram.event - INFO - Update id=194206264 is handled. Duration 111 ms by bot id=8642131121
+2026-03-10 20:04:07,581 - __main__ - INFO - Нажата кнопка добавления аккаунта пользователем 1366437406
+2026-03-10 20:04:08,528 - __main__ - INFO - Отправлен запрос на ввод номера телефона
+2026-03-10 20:04:08,529 - aiogram.event - INFO - Update id=194206265 is handled. Duration 948 ms by bot id=8642131121
+2026-03-10 20:04:12,528 - __main__ - INFO - Нажата кнопка: +13234327329
+2026-03-10 20:04:12,528 - aiogram.event - INFO - Update id=194206266 is handled. Duration 0 ms by bot id=8642131121
+2026-03-10 20:13:07,501 - __main__ - INFO - База данных инициализирована
+2026-03-10 20:13:07,502 - asyncio - DEBUG - Using proactor: IocpProactor
+2026-03-10 20:13:07,927 - __main__ - INFO - ✅ Бот @haslerrassilka_mybot успешно запущен!
+2026-03-10 20:13:07,927 - __main__ - INFO - ✅ API_ID: 32347926
+2026-03-10 20:13:07,927 - __main__ - INFO - ✅ ADMIN_IDS: [1366437406]
+2026-03-10 20:13:07,928 - __main__ - INFO - Найдено 0 аккаунтов в базе данных
+2026-03-10 20:13:07,928 - __main__ - INFO - 🚀 Бот готов к работе!
+2026-03-10 20:13:07,928 - aiogram.dispatcher - INFO - Start polling
+2026-03-10 20:13:08,004 - aiogram.dispatcher - INFO - Run polling for bot @haslerrassilka_mybot id=8642131121 - 'хаслер'
+2026-03-10 20:13:15,096 - __main__ - INFO - Пользователь 1366437406 запустил бота
+2026-03-10 20:13:16,605 - aiogram.event - INFO - Update id=194206267 is handled. Duration 1509 ms by bot id=8642131121
+2026-03-10 20:13:20,715 - __main__ - INFO - Нажата кнопка: 📱 Управление аккаунтами
+2026-03-10 20:13:20,715 - __main__ - INFO - Показываем меню управления аккаунтами
+2026-03-10 20:13:20,818 - aiogram.event - INFO - Update id=194206268 is handled. Duration 103 ms by bot id=8642131121
+2026-03-10 20:13:22,126 - __main__ - INFO - Нажата кнопка добавления аккаунта пользователем 1366437406
+2026-03-10 20:13:23,247 - __main__ - INFO - Отправлен запрос на ввод номера телефона
+2026-03-10 20:13:23,247 - aiogram.event - INFO - Update id=194206269 is handled. Duration 1121 ms by bot id=8642131121
+2026-03-10 20:13:26,691 - __main__ - INFO - Нажата кнопка: +13234327329
+2026-03-10 20:13:26,692 - aiogram.event - INFO - Update id=194206270 is handled. Duration 0 ms by bot id=8642131121
+2026-03-10 20:13:49,433 - __main__ - INFO - Нажата кнопка: +13234327329
++13234327329
++13234327329
+2026-03-10 20:13:49,433 - aiogram.event - INFO - Update id=194206271 is handled. Duration 0 ms by bot id=8642131121
+2026-03-10 20:13:50,080 - __main__ - INFO - Нажата кнопка: +13234327329
+2026-03-10 20:13:50,080 - aiogram.event - INFO - Update id=194206272 is handled. Duration 0 ms by bot id=8642131121
+2026-03-10 20:13:51,597 - __main__ - INFO - Нажата кнопка: +13234327329
+2026-03-10 20:13:51,598 - aiogram.event - INFO - Update id=194206273 is handled. Duration 0 ms by bot id=8642131121
+2026-03-10 20:13:51,676 - __main__ - INFO - Нажата кнопка: +13234327329
+2026-03-10 20:13:51,676 - aiogram.event - INFO - Update id=194206274 is handled. Duration 0 ms by bot id=8642131121
+2026-03-10 20:13:51,804 - __main__ - INFO - Нажата кнопка: +13234327329
+2026-03-10 20:13:51,805 - aiogram.event - INFO - Update id=194206275 is handled. Duration 0 ms by bot id=8642131121
+2026-03-10 20:13:52,312 - __main__ - INFO - Нажата кнопка: +13234327329
+2026-03-10 20:13:52,313 - aiogram.event - INFO - Update id=194206276 is handled. Duration 0 ms by bot id=8642131121
+2026-03-10 20:13:53,422 - __main__ - INFO - Нажата кнопка: +13234327329
+2026-03-10 20:13:53,422 - aiogram.event - INFO - Update id=194206277 is handled. Duration 0 ms by bot id=8642131121
+2026-03-10 20:13:54,053 - __main__ - INFO - Нажата кнопка: +13234327329
+2026-03-10 20:13:54,053 - aiogram.event - INFO - Update id=194206278 is handled. Duration 0 ms by bot id=8642131121
+2026-03-10 20:14:03,401 - __main__ - INFO - Нажата кнопка: 📱 Управление аккаунтами
+2026-03-10 20:14:03,401 - __main__ - INFO - Показываем меню управления аккаунтами
+2026-03-10 20:14:04,584 - aiogram.event - INFO - Update id=194206279 is handled. Duration 1183 ms by bot id=8642131121
+2026-03-10 20:14:07,300 - __main__ - INFO - Запрос списка аккаунтов
+2026-03-10 20:14:07,594 - aiogram.event - INFO - Update id=194206280 is handled. Duration 294 ms by bot id=8642131121
+2026-03-10 20:14:09,494 - __main__ - INFO - Нажата кнопка: 📱 Управление аккаунтами
+2026-03-10 20:14:09,494 - __main__ - INFO - Показываем меню управления аккаунтами
+2026-03-10 20:14:10,085 - aiogram.event - INFO - Update id=194206281 is handled. Duration 591 ms by bot id=8642131121
+2026-03-10 20:14:12,080 - __main__ - INFO - Нажата нереализованная кнопка: check_connection
+2026-03-10 20:14:12,250 - aiogram.event - INFO - Update id=194206282 is handled. Duration 169 ms by bot id=8642131121
